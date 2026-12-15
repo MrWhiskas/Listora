@@ -1,61 +1,177 @@
 # Source Available Non-Commercial No-Derivatives License v1.0
 
-Copyright (c) 2026 [Copyright Holder]
+# Лицензия на программное обеспечение с открытым исходным кодом для некоммерческого использования без права модификации v1.0
 
-All rights reserved.
+Copyright © 2026 [Имя правообладателя / Copyright Holder]
 
-## 1. Permitted Use
+Все права защищены. All rights reserved.
 
-Permission is granted, free of charge, to any person obtaining a copy of this software and associated documentation (the "Software") to:
+---
 
-- View, inspect, and study the source code.
-- Download, install, and execute the unmodified Software exclusively for personal, non-commercial purposes.
+# Русская версия (RU)
 
-## 2. Restrictions
+## 1. Общие положения
+
+Настоящая лицензия определяет условия использования программного обеспечения, его исходного кода, документации и связанных материалов (далее — «Программное обеспечение»).
+
+Исходный код Программного обеспечения предоставляется в публичном доступе исключительно на условиях настоящей лицензии.
+
+Публичная доступность исходного кода не означает отказа правообладателя от исключительных прав на Программное обеспечение.
+
+## 2. Разрешённое использование
+
+Пользователю безвозмездно предоставляется право:
+
+- Просматривать, анализировать и изучать исходный код.
+- Загружать и устанавливать Программное обеспечение.
+- Использовать Программное обеспечение в неизменённом виде исключительно в личных некоммерческих целях.
+
+## 3. Ограничения
+
+Без предварительного письменного согласия правообладателя запрещается:
+
+- Использовать Программное обеспечение в коммерческих целях.
+- Использовать Программное обеспечение для обеспечения деятельности коммерческих организаций, в том числе для внутренних нужд.
+- Модифицировать, изменять, адаптировать или переводить исходный код.
+- Создавать производные программные продукты.
+- Создавать и поддерживать независимые форки Программного обеспечения.
+- Распространять и публиковать копии Программного обеспечения за пределами прав, прямо предоставленных настоящей лицензией.
+- Использовать исходный код полностью или частично в других программных продуктах и проектах.
+- Продавать, сдавать в аренду, сублицензировать или иным образом коммерциализировать Программное обеспечение.
+- Предоставлять Программное обеспечение в качестве коммерческого облачного сервиса, SaaS или иной платной услуги.
+- Удалять или изменять сведения об авторских правах, правообладателе и условиях лицензирования.
+
+## 4. Особенности использования GitHub
+
+Настоящая лицензия не ограничивает права, прямо предоставленные пользователям действующим пользовательским соглашением GitHub.
+
+Создание форка средствами платформы GitHub не предоставляет дополнительных прав на модификацию, коммерческое использование или распространение Программного обеспечения за пределами прав, предоставленных пользовательским соглашением GitHub или обязательными нормами законодательства.
+
+## 5. Получение дополнительных разрешений
+
+Любое использование Программного обеспечения, выходящее за пределы настоящей лицензии, допускается исключительно при наличии предварительного письменного согласия правообладателя.
+
+Правообладатель вправе предоставлять дополнительные права и разрешения на основании отдельных лицензионных соглашений, в том числе на коммерческой основе.
+
+## 6. Интеллектуальная собственность
+
+Все исключительные права на Программное обеспечение сохраняются за соответствующими правообладателями.
+
+Настоящая лицензия не предусматривает передачу исключительных прав или права собственности на Программное обеспечение.
+
+Все права, прямо не предоставленные настоящей лицензией, сохраняются за правообладателем.
+
+## 7. Прекращение действия лицензии
+
+В случае нарушения условий настоящей лицензии предоставленные пользователю права автоматически прекращаются в пределах, допускаемых применимым законодательством.
+
+После прекращения действия лицензии пользователь обязан прекратить использование Программного обеспечения и удалить находящиеся у него копии, если иное не предусмотрено законодательством.
+
+## 8. Отказ от гарантий
+
+Программное обеспечение предоставляется на условиях «КАК ЕСТЬ» (AS IS), без каких-либо явных или подразумеваемых гарантий, включая гарантии пригодности для конкретных целей, работоспособности и отсутствия нарушений прав третьих лиц.
+
+## 9. Ограничение ответственности
+
+В максимально допустимой применимым законодательством степени правообладатель не несёт ответственности за прямые, косвенные, случайные или иные убытки, возникшие вследствие использования или невозможности использования Программного обеспечения.
+
+## 10. Применимое законодательство
+
+Ни одно положение настоящей лицензии не ограничивает права пользователей, которые не могут быть ограничены в соответствии с обязательными нормами применимого законодательства.
+
+Если отдельное положение настоящей лицензии признано недействительным, остальные положения сохраняют свою силу.
+
+## 11. Язык лицензии
+
+Настоящая лицензия составлена на русском и английском языках.
+
+В случае расхождений, противоречий или различий в толковании преимущественную силу имеет русскоязычная версия в пределах, допускаемых применимым законодательством.
+
+---
+
+# English Version (EN)
+
+## 1. General Provisions
+
+This license governs the use of the software, its source code, documentation, and associated materials (the "Software").
+
+The source code of the Software is made publicly available exclusively under the terms of this license.
+
+Public availability of the source code does not constitute a waiver of the copyright holder's exclusive rights to the Software.
+
+## 2. Permitted Use
+
+Permission is granted, free of charge, to:
+
+- View, analyze, and study the source code.
+- Download and install the Software.
+- Use the unmodified Software exclusively for personal, non-commercial purposes.
+
+## 3. Restrictions
 
 Without the prior written permission of the copyright holder, you may not:
 
-- Use the Software for any commercial or business purpose, including internal business operations.
-- Modify, adapt, translate, or create derivative works based on the Software.
-- Copy or redistribute the Software beyond the permissions expressly granted by this license.
-- Create, maintain, or distribute independent forks of the Software.
-- Incorporate the Software or any portion of its source code into another project or product.
-- Sell, rent, sublicense, or otherwise monetize the Software.
-- Provide the Software as a commercial hosted service.
-- Remove or alter copyright notices, attribution, or licensing information.
+- Use the Software for commercial purposes.
+- Use the Software to support the activities of commercial organizations, including internal business operations.
+- Modify, alter, adapt, or translate the source code.
+- Create derivative software products.
+- Create or maintain independent forks of the Software.
+- Distribute or publish copies of the Software beyond the rights expressly granted under this license.
+- Incorporate the source code, in whole or in part, into other software products or projects.
+- Sell, rent, sublicense, or otherwise commercialize the Software.
+- Provide the Software as a commercial cloud service, SaaS, or any other paid service.
+- Remove or alter copyright notices, copyright holder information, or licensing terms.
 
-## 3. GitHub Platform Exception
+## 4. GitHub Platform Exception
 
-Nothing in this license restricts rights expressly granted under the applicable GitHub Terms of Service.
+Nothing in this license restricts rights expressly granted to users under the applicable GitHub Terms of Service.
 
-Forking through GitHub does not grant additional rights to modify, commercially exploit, or redistribute the Software beyond those provided by the applicable GitHub Terms of Service or mandatory law.
+Forking through the GitHub platform does not grant additional rights to modify, commercially exploit, or distribute the Software beyond the rights provided by the applicable GitHub Terms of Service or mandatory provisions of law.
 
-## 4. Additional Permissions
+## 5. Additional Permissions
 
-Any use outside the scope of this license requires prior written permission from the copyright holder.
+Any use of the Software outside the scope of this license requires prior written permission from the copyright holder.
 
-The copyright holder may grant additional permissions under separate licensing agreements.
+The copyright holder may grant additional rights and permissions under separate licensing agreements, including commercial agreements.
 
-## 5. Ownership
+## 6. Intellectual Property
 
-All intellectual property rights in the Software remain with their respective copyright holders.
+All exclusive intellectual property rights in the Software remain with their respective copyright holders.
 
-No ownership rights are transferred under this license.
+This license does not transfer exclusive rights or ownership of the Software.
 
-## 6. Termination
+All rights not expressly granted under this license are reserved by the copyright holder.
 
-The permissions granted under this license automatically terminate upon violation of its terms, to the extent permitted by applicable law.
+## 7. Termination
 
-## 7. Disclaimer of Warranty
+The rights granted under this license automatically terminate upon violation of its terms, to the extent permitted by applicable law.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+Upon termination, the user must cease using the Software and delete all copies in their possession, unless otherwise provided by law.
 
-## 8. Limitation of Liability
+## 8. Disclaimer of Warranty
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, FUNCTIONALITY, AND NON-INFRINGEMENT.
 
-## 9. Applicable Law
+## 9. Limitation of Liability
 
-Nothing in this license limits rights that cannot lawfully be restricted under applicable law.
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, OR OTHER DAMAGES ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
 
-All rights not expressly granted are reserved.
+## 10. Applicable Law
+
+Nothing in this license restricts user rights that cannot be restricted under mandatory provisions of applicable law.
+
+If any provision of this license is held invalid, the remaining provisions shall remain in effect.
+
+## 11. License Language
+
+This license is provided in both Russian and English.
+
+In the event of any discrepancy, contradiction, or difference in interpretation, the Russian version shall prevail to the extent permitted by applicable law.
+
+---
+
+SPDX-License-Identifier: LicenseRef-SourceAvailable-NC-ND-1.0
+
+Copyright © 2026 [Имя правообладателя / Copyright Holder]
+
+Все права защищены. All rights reserved.
