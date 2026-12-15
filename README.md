@@ -20,11 +20,11 @@
 Компиляция проверена со стандартными сборками .NET 6. Excel-часть компонента использует стандартные библиотеки .NET, включая средства работы с ZIP, XML и типом `System.Drawing.Color`.
 
 1. Добавьте `Listora.cs` в проект C# с включением файла в компиляцию.
-2. Подключите пространство имён `Макросы.Excel.XlsIo`.
+2. Подключите пространство имён `Listora.Spreadsheets;.
 3. Перекомпилируйте приложение. При переносе существующего кода замените подключение пространства имён XlsIO и проверьте используемые операции.
 
 ```csharp
-using Макросы.Excel.XlsIo;
+using Listora.Spreadsheets;
 ```
 
 Компонент обработки Excel не требует ссылок на Syncfusion XlsIO, EPPlus, Open XML SDK или API внешней отчётной системы.
@@ -32,7 +32,7 @@ using Макросы.Excel.XlsIo;
 ## Создание отчёта
 
 ```csharp
-using Макросы.Excel.XlsIo;
+using Listora.Spreadsheets;
 
 using (var engine = new ExcelEngine())
 using (var workbook = engine.Excel.Workbooks.Create(1))
